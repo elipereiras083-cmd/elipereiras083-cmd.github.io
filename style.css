@@ -20,6 +20,14 @@ body {
   font-family: 'Irish Grover', cursive;
 }
 
+.contacto {
+  background-color: #FFD9E4;
+  color: #730021;
+  text-align: left;
+  padding: 60px 20px;
+
+  
+
 .lema {
   font-size: 1.2rem;
   max-width: 500px;
