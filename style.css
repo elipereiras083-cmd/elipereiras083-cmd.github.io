@@ -6,7 +6,14 @@ body {
   background-color: #fff;
   background-image: url("fondo.png");
 }
-       
+body.fondo-partido {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url('fondo-2.jpg'), url('fondo.jpg');
+  background-position: left center, right center;
+  background-size: 50% 100%, 50% 100%;
+  background-repeat: no-repeat;
+}       
 .portada {
   background-color: #FFD9E4;
   color: #730021;
@@ -26,12 +33,7 @@ body {
   color: #730021;
   text-align: left;
   padding: 25px 20px;
-  margin: 0;
-  min-height: 100vh;
-  background-image: url('fondo-2.jpg'), url('fondo.jpg');
-  background-position: left center, right center;
-  background-size: 50% 100%, 50% 100%;
-  background-repeat: no-repeat;
+  
 }
 .porq h1 {
   margin: 0;
