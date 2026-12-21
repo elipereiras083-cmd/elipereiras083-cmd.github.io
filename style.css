@@ -510,13 +510,16 @@ footer {
   background-image: url("ella-background.jpg");
   cursor: url("normal.cur") 0 0, default;
 }
-.pepito-main {
-  width: 20%;
-  margin: 30px 20px 30px 2.5%;
-  padding: 20px 30px;
+  .pepito-main {
+  box-sizing: border-box;
+  width: 260px;
+  max-width: 90vw;
+  min-height: calc(100vh - 88px);
+  margin: 68px 0 24px 2.5%; /* antes 30px arriba */
+  padding: 24px 20px;
   background-color: #fff;
-  border-radius: 12px;
   background-image: url("fondo-2.png");
+  border-radius: 12px;
 }
 
   
