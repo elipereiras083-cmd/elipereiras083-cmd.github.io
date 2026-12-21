@@ -32,6 +32,37 @@ body {
   font-family: 'Mea Culpa', cursive;
 }
 
+/* Ticket con "Augusto y Eli" superpuesto */
+.banner-box {
+  position: relative;
+  display: inline-block;
+  max-width: 520px;
+  width: 100%;
+  margin: 0 auto 18px;
+}
+
+.banner-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.banner-titulo {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 24px;
+  font-family: 'Mea Culpa', cursive;
+  font-size: 3rem;
+  font-weight: normal;
+  color: #730021;
+  text-align: center;
+  pointer-events: none;
+}
+
 .banner-ticket {
   max-width: 720px;
   margin: 0 auto;
@@ -342,7 +373,9 @@ footer {
     padding: 36px 24px;
   }
 
-  .banner-ticket h1 {
-    font-size: 2.2rem;
+  .banner-titulo {
+    font-size: 2.1rem;
   }
 }
+
+
