@@ -296,3 +296,11 @@ button,
 .volver-wrap {
   cursor: url("link.cur") 8 0, pointer;
 }
+.fondogaleria {
+  font-family: Fredoka, Helvetica, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+  background-image: url("fondogaleria.png");
+}
