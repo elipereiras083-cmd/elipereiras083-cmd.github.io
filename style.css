@@ -146,21 +146,38 @@ footer {
   height: auto;
 }
 .galeria {
-  columns: 4 240px; /* hasta 4 columnas, mín. ~240px cada una */
-  column-gap: 16px;
+  columns: 4 240px;
+  column-gap: 20px;
+  padding: 20px;
 }
 
 .galeria .marco {
   break-inside: avoid;
   margin: 0 0 24px;
+  padding: 18px; /* espacio del encaje alrededor de la foto */
+  box-sizing: border-box;
+  border: 24px solid transparent;
+  border-image-source: url("lace.png");
+  border-image-slice: 84 fill;
+  border-image-repeat: round;
+}
+
+.galeria .marco-contenido {
+  margin: 0;
 }
 
 .galeria img {
-  width: auto;
-  max-width: 100%;
+  width: 100%;
   height: auto;
   aspect-ratio: auto;
   object-fit: initial;
   border-radius: 8px;
   display: block;
+}
+
+.boton-back {
+  display: block;
+  width: 64px;
+  height: auto;
+  margin: 24px auto 36px;
 }
