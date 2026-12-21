@@ -69,20 +69,6 @@ body {
   gap: 12px;
 }
 
-.porq {
-  background-color: #FFD9E4;
-  color: #730021;
-  text-align: left;
-  padding: 25px 20px;
-}
-
-.porq h1 {
-  margin: 0;
-  font-family: 'Mea Culpa', cursive;
-  font-weight: normal;
-  font-size: 2.5rem;
-  line-height: 1.2;
-}
 
 .lema {
   font-size: 1.2rem;
@@ -574,7 +560,7 @@ body.el-page .volver-wrap {
 
 .pepita-main p {
   margin: 0;
-  color: #FF2865;
+  color: #FFB8CC;
 }
 .pepito-image {
   display: block;
@@ -587,7 +573,7 @@ body.el-page .volver-wrap {
 
 .pepito-main h1 {
   margin: 0 0 8px;
-  font-family: Fredoka, cursive;
+  font-family: 'Mea Culpa', cursive;
   font-weight: normal;
   font-size: 2.5rem;
   line-height: 1.1;
