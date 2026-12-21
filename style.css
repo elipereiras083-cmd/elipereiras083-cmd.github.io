@@ -352,9 +352,23 @@ footer {
     grid-template-columns: 1fr;
   }
 }
-.pampa { 
-  float: left; /* cambiá a right si lo querés a la derecha */
-  width: 120px;
+.pamita-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pampa {
+  width: 96px;
   height: auto;
-  margin: 0 16px 10px 0;
+  flex-shrink: 0;
+  display: block;
+}
+
+.pamita-header h1 {
+  margin: 0;
+  font-family: 'Mea Culpa', cursive;
+  font-weight: normal;
+  font-size: 2.8rem;
+  color: #730021;
 }
