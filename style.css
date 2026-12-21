@@ -773,3 +773,17 @@ body.el-page .volver-wrap {
   from { opacity: 0; transform: translateY(6px); }
   to   { opacity: 1; transform: translateY(0); }
 }
+.pepito-extra {
+  position: relative;   /* línea nueva: la imagen se mide desde acá */
+}
+
+.apoyado {
+  position: absolute;
+  bottom: calc(100% - 2px);   /* la base de la imagen toca el borde de arriba */
+  right: 30px;                /* distancia desde la esquina derecha */
+  width: 110px;
+  height: auto;
+  pointer-events: none;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.2));
+}
