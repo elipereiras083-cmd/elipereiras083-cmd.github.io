@@ -352,7 +352,7 @@ footer {
     grid-template-columns: 1fr;
   }
 }
-.pamita-header {
+.pampita-header {
   display: flex;
   align-items: center;
   gap: 16px;
@@ -365,7 +365,7 @@ footer {
   display: block;
 }
 
-.pamita-header h1 {
+.pampita-header h1 {
   margin: 0;
   font-family: 'Mea Culpa', cursive;
   font-weight: normal;
