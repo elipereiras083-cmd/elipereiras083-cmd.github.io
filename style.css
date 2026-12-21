@@ -56,6 +56,7 @@ main {
   margin: 0 auto;
   padding: 20px 30px;
   background-color: #fff;
+  background-image: url("fondo-2.png");
   border-radius: 12px;
 }
 
