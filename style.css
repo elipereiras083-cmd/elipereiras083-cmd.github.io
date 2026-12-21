@@ -126,3 +126,22 @@ footer {
     display: none;
   }
 }
+.marco {
+  --borderwidth: 60px;
+  border: var(--borderwidth) solid transparent;
+  border-image-source: url("lace.png");
+  margin: var(--borderwidth);
+  border-image-slice: 84;
+  border-image-repeat: round;
+  border-image-outset: 1;
+}
+
+.marco > .marco-contenido {
+  margin: calc(0px - var(--borderwidth));
+}
+
+.marco img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
