@@ -30,11 +30,41 @@
         <div class="about-fila"><h2>Película favorita:</h2><p>EL CACAS</p></div>
         <div class="about-fila"><h2>Mi recuerdo favorito juntos:</h2><p>LEPREGUNTARE</p></div>
         <div class="about-fila"><h2>Algo que quiero que hagamos juntos este año:</h2><p>caca</p></div>
+        <div class="amo-caja">
+  <h2>¿Porqué me hace sentir tan amada?</h2>
+  <p class="amo-mensaje" id="amo-mensaje" aria-live="polite">Tocá el botón 💙</p>
+  <button class="amo-boton" id="amo-boton" type="button">Otra razón</button>
 </div>
-      </div>
+</div>
+      
 
-    </div>
+<script>
+  const razones = [
+    "Siempre me cuida mucho",
+    "Me hace sentir como una princesita",
+    "Me ayuda siempre con los problemas que tengo",
+    "Hace muy lindos masajitos",
+    "Se preocupa porque siempre esté mejor",
+    "Me tiene paciencia aunque sea medio bobita",
+    "Es muy inteligente"
+  ];
 
-    <script src="sparkles-el.js"></script>
+  let ultima = -1;
+
+  document.getElementById("amo-boton").addEventListener("click", () => {
+    let i;
+    do {
+      i = Math.floor(Math.random() * razones.length);
+    } while (i === ultima && razones.length > 1);
+    ultima = i;
+
+    const caja = document.getElementById("amo-mensaje");
+    caja.textContent = razones[i];
+    caja.classList.remove("amo-aparece");
+    void caja.offsetWidth; // reinicia la animación
+    caja.classList.add("amo-aparece");
+  });
+</script>
+<script src="sparkles-el.js"></script>    
   </body>
 </html>
