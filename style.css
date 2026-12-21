@@ -20,6 +20,7 @@ body {
   color: #730021;
   text-align: center;
   padding: 50px 20px;
+  background-image: url("pbackground");
 }
 
 .portada h1 {
