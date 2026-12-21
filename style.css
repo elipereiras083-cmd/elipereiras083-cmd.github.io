@@ -261,6 +261,22 @@ footer {
 
 .cancion-meta .cancion-desc {
   margin: 0 !important;
+
+  .chispa {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  font-size: 16px;
+  transform: translate(-50%, -50%);
+  animation: desvanecer 0.8s forwards;
+}
+
+@keyframes desvanecer {
+  to {
+    opacity: 0;
+    transform: translate(-50%, 20px) scale(0.3);
+  }
+}
   color: #730021;
   font-weight: 700;
 }
