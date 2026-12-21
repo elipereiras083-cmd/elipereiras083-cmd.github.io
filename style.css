@@ -491,3 +491,24 @@ footer {
   width: 100%;
   margin: 0; /* anula el margin: 0 auto de main para que el flex lo centre exacto */
 }
+
+.pepito-body { 
+  font-family: Fredoka, Helvetica, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+  background-image: url("pepito-background.jpg");
+  cursor: url("normal.cur") 0 0, default;
+}
+
+.pepito-main {
+  width: 20%;
+  margin: 30px 20px 30px 2.5%;
+  padding: 20px 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  background-image: url("fondo-2.png")
+}
+
+  
