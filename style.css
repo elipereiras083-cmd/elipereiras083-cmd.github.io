@@ -510,18 +510,6 @@ footer {
   background-image: url("ella-background.jpg");
   cursor: url("normal.cur") 0 0, default;
 }
-  .pepito-main {
-  box-sizing: border-box;
-  width: 260px;
-  max-width: 90vw;
-  min-height: calc(100vh - 88px);
-  margin: 68px 0 24px 2.5%; /* antes 30px arriba */
-  padding: 24px 20px;
-  background-color: #fff;
-  background-image: url("fondo-2.png");
-  border-radius: 12px;
-}
-
   
 .perfil-card--el {
   background-color: #D6EBFF;
@@ -582,7 +570,7 @@ body.el-page .volver-wrap {
 
 .pepito-main p {
   margin: 0;
-  color: #730021;
+  color: #2E93FF;
 }
 
 @media (max-width: 768px) {
