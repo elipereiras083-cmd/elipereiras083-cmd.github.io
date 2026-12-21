@@ -68,8 +68,8 @@ main {
   border-radius: 12px;
 }
 .mainizq {
-  max-width: 700px;
-  margin: 30px 0 30px 40px;   /* arriba, derecha, abajo, izquierda */
+  width: 35%;
+  margin: 30px 0 30px 2.5%;  /* arriba, derecha, abajo, izquierda */
   padding: 20px 30px;
   background-color: #fff;
   border-radius: 12px;
