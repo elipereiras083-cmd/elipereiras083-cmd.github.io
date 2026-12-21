@@ -26,12 +26,13 @@ body {
   color: #730021;
   text-align: left;
   padding: 25px 20px;
+}
+.porq h1 {
   margin: 0;
   font-family: 'Mea Culpa', cursive;
   font-weight: normal;
   font-size: 2.5rem;
-}
-  
+  line-height: 1.2;
 
 .lema {
   font-size: 1.2rem;
