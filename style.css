@@ -622,13 +622,13 @@ body.el-page .volver-wrap {
   display: flex;
   align-items: flex-start;
   gap: 24px;
-  margin: 30px 2.5% 30px 140px;   /* arriba, derecha, abajo, izquierda */
+  margin: 30px 2.5% 30px 120px;   /* arriba, derecha, abajo, izquierda */
 }
 
 .pepito-extra {
   box-sizing: border-box;
   flex: 1;
-  max-width: 560px;
+  max-width: none;
   margin-top: 120px;
   padding: 24px 20px;
   background-color: #fff;
@@ -644,4 +644,21 @@ body.el-page .volver-wrap {
 .pepito-extra p {
   margin: 0;
   color: #2E93FF;
+}
+.about-fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin-bottom: 10px;
+}
+
+.about-fila h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.about-fila p {
+  margin: 0;
+  font-size: 1.1rem;
 }
