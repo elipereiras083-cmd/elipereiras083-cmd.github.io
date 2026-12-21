@@ -130,7 +130,7 @@ footer {
   --borderwidth: 40px;
   border: var(--borderwidth) solid transparent;
   border-image-source: url("lace.png");
-  margin: var(--borderwidth);
+  margin: 0 0 24px;
   border-image-slice: 84;
   border-image-repeat: round;
   border-image-outset: 1;
@@ -146,10 +146,13 @@ footer {
   height: auto;
 }
 .galeria {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 24px;
+  columns: 4 240px; /* hasta 4 columnas, mín. ~240px cada una */
+  column-gap: 16px;
+}
+
+.galeria .marco {
+  break-inside: avoid;
+  margin: 0 0 24px;
 }
 
 .galeria img {
