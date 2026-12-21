@@ -305,3 +305,11 @@ button,
   background-color: #fff;
   background-image: url("fondogaleria.png");
 }
+.sticker {
+  display: block;
+  width: 260px;
+  max-width: 80%;
+  height: auto;
+  margin: 10px auto 0;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.25));
+}
