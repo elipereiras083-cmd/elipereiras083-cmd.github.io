@@ -244,6 +244,26 @@ footer {
   color: #730021;
   font-weight: 700;
 }
+.cancion-meta {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 10px;
+  min-height: 36px;
+}
+
+.cancion-meta .cancion-icono {
+  width: 36px !important;
+  height: auto !important;
+  flex-shrink: 0;
+  display: block;
+}
+
+.cancion-meta .cancion-desc {
+  margin: 0 !important;
+  color: #730021;
+  font-weight: 700;
+}
 
 @media (max-width: 680px) {
   .canciones-grid {
