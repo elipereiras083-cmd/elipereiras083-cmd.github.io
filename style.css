@@ -478,3 +478,16 @@ footer {
     height: 82px;
   }
 }
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 76px 16px 32px;
+  box-sizing: border-box;
+}
+
+.profile-main {
+  width: 100%;
+  margin: 0; /* anula el margin: 0 auto de main para que el flex lo centre exacto */
+}
