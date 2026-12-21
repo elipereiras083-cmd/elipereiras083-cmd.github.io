@@ -154,11 +154,11 @@ footer {
 .galeria .marco {
   break-inside: avoid;
   margin: 0 0 24px;
-  padding: 18px; /* espacio del encaje alrededor de la foto */
+  padding: 6px; /* antes 18px, así no queda tanta luz/blanco */
   box-sizing: border-box;
   border: 24px solid transparent;
   border-image-source: url("lace.png");
-  border-image-slice: 84 fill;
+  border-image-slice: 84; /* sin "fill" */
   border-image-repeat: round;
 }
 
