@@ -270,3 +270,13 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+body {
+  cursor: url("normal.cur") 0 0, default;
+}
+
+a,
+button,
+.boton,
+.volver-wrap {
+  cursor: url("link.cur") 8 0, pointer;
+}
