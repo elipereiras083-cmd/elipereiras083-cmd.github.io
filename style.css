@@ -635,7 +635,24 @@ body.el-page .volver-wrap {
   background-image: url("fondo-2.png");
   border-radius: 12px;
 }
-
+.pepita-extra {
+  box-sizing: border-box;
+  flex: 1;
+  max-width: none;
+  margin-top: 120px;
+  padding: 24px 20px;
+  background-color: #fff;
+  background-image: url("fondo-2.png");
+  border-radius: 12px;
+}
+.pepita-extra h2 {
+  martin: 0 0 8px;
+  color: #730021
+}
+.pepita-extra p {
+  margin 0;
+  color: #FF2865;
+}
 .pepito-extra h2 {
   margin: 0 0 8px;
   color: #004FA3;
