@@ -102,6 +102,12 @@ footer {
   object-fit: cover;
   z-index: -1;
 }
+.ratitatext {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  text-shadow: 0 0 6px #000, 0 0 12px #000;
+}
 .gif {
   position: fixed;
   top: 150px;
