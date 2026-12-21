@@ -6,11 +6,7 @@ body {
   background-color: #fff;
   background-image: url("fondo.png")
 }
-main {
-  max-width: 700px;
-  margin: 0 auto;
-  padding: 20px;
-  background-color: #fff;          
+       
 }
 .portada {
   background-color: #FFD9E4;
