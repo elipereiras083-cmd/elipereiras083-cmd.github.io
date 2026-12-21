@@ -109,12 +109,11 @@ footer {
   text-shadow: 0 0 6px #000, 0 0 12px #000;
 }
 .gif {
-  position: fixed;
+  position: sticky; top: 150px;
   top: 150px;
   width: 150px;
 }
 .gif-izq {
-  position: fixed;
   left: 20px;
 }
 
