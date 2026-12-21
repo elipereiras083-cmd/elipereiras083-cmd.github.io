@@ -508,7 +508,7 @@ footer {
   padding: 20px 30px;
   background-color: #fff;
   border-radius: 12px;
-  background-image: url("fondo-2.png")
+  background-image: url("fondo-2.png");
 }
 
   
@@ -528,4 +528,14 @@ footer {
 
 .perfil-card--el .perfil-nombre {
   color: #1F4E78;
+}
+body.el-page {
+  cursor: url("normal.ani") 0 0, auto;
+}
+
+body.el-page a,
+body.el-page button,
+body.el-page .boton,
+body.el-page .volver-wrap {
+  cursor: url("link.ani") 8 0, pointer;
 }
