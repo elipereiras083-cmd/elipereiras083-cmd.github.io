@@ -646,11 +646,11 @@ body.el-page .volver-wrap {
   border-radius: 12px;
 }
 .pepita-extra h2 {
-  martin: 0 0 8px;
+  margin: 0 0 8px;
   color: #730021
 }
 .pepita-extra p {
-  margin 0;
+  margin: 0;
   color: #FF2865;
 }
 .pepito-extra h2 {
