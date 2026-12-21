@@ -352,3 +352,9 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+.pampa { 
+  float: left; /* cambiá a right si lo querés a la derecha */
+  width: 120px;
+  height: auto;
+  margin: 0 16px 10px 0;
+}
