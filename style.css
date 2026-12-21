@@ -114,6 +114,7 @@ footer {
   width: 150px;
 }
 .gif-izq {
+  position: fixed;
   left: 20px;
 }
 
