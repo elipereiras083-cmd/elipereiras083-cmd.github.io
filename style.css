@@ -423,3 +423,58 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+.perfiles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 160px));
+  justify-content: center;
+  gap: 24px;
+  padding: 12px 0;
+}
+
+.perfil-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 14px;
+  background-color: #FFD9E4;
+  border: 2px solid #FF2865;
+  border-radius: 18px;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #FF2865;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.perfil-card:hover {
+  transform: translateY(-4px);
+  background-color: #ffc4d6;
+}
+
+.perfil-avatar {
+  width: 104px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #730021;
+  background-color: #fff;
+  display: block;
+}
+
+.perfil-nombre {
+  font-family: 'Mea Culpa', cursive;
+  font-size: 2rem;
+  line-height: 1;
+  color: #730021;
+}
+
+@media (max-width: 480px) {
+  .perfiles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .perfil-avatar {
+    width: 82px;
+    height: 82px;
+  }
+}
