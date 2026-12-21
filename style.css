@@ -15,6 +15,7 @@ body {
   background-repeat: no-repeat;
 }       
 .portada {
+  position: relative;
   background-color: #FFD9E4;
   color: #730021;
   text-align: center;
@@ -109,9 +110,10 @@ footer {
   text-shadow: 0 0 6px #000, 0 0 12px #000;
 }
 .gif {
-  position: sticky; top: 150px;
-  top: 150px;
+  position: absolute;
+  top: 24px;
   width: 150px;
+  z-index: 2;
 }
 .gif-izq {
   left: 20px;
