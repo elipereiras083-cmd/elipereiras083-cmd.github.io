@@ -1,62 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
   <head>
-<body>
       <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Recuerdos</title>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&family=Mea+Culpa&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<script>
-  function acomodarGaleria() {
-    const galeria = document.querySelector('.galeria');
-    if (!galeria) return;
-
-    const items = Array.from(galeria.querySelectorAll('.marco'));
-    const gap = 24;
-    const minCol = 240;
-    const anchoDisp = galeria.clientWidth;
-    const cols = Math.max(1, Math.floor((anchoDisp + gap) / (minCol + gap)));
-    const colWidth = (anchoDisp - gap * (cols - 1)) / cols;
-    const alturas = new Array(cols).fill(0);
-
-    galeria.style.position = 'relative';
-
-    items.forEach((item) => {
-      item.style.position = 'absolute';
-      item.style.width = `${colWidth}px`;
-      item.style.margin = '0';
-
-      // Elige la columna más baja; si empatan, toma la de más a la izquierda
-      let col = 0;
-      for (let i = 1; i < cols; i++) {
-        if (alturas[i] < alturas[col]) col = i;
-      }
-
-      const x = col * (colWidth + gap);
-      const y = alturas[col];
-
-      item.style.transform = `translate(${x}px, ${y}px)`;
-      alturas[col] = y + item.offsetHeight + gap;
-    });
-
-    galeria.style.height = `${Math.max(0, ...alturas)}px`;
-  }
-
-  window.addEventListener('load', acomodarGaleria);
-  window.addEventListener('resize', acomodarGaleria);
-  document.querySelectorAll('.galeria img').forEach((img) => {
-    img.addEventListener('load', acomodarGaleria);
-  });
-</script>
-  <div class="galeria">
-    <a href="index.html">
+<body>
+<a class="volver-wrap" href="index.html">
     <img class="boton-back" src="boton-back.png" alt="Volver al inicio">
     <span class="volver-texto">Volver al inicio</span>
     </a>
-  
 
+  
+  <div class="galeria">
+    
     <article class="marco">
       <div class="marco-contenido">
         <img src="galeria1.JPEG" alt="Foto 1">
@@ -127,6 +86,47 @@
   </div>
 
   
-  </a>
+  <script>
+  function acomodarGaleria() {
+    const galeria = document.querySelector('.galeria');
+    if (!galeria) return;
+
+    const items = Array.from(galeria.querySelectorAll('.marco'));
+    const gap = 24;
+    const minCol = 240;
+    const anchoDisp = galeria.clientWidth;
+    const cols = Math.max(1, Math.floor((anchoDisp + gap) / (minCol + gap)));
+    const colWidth = (anchoDisp - gap * (cols - 1)) / cols;
+    const alturas = new Array(cols).fill(0);
+
+    galeria.style.position = 'relative';
+
+    items.forEach((item) => {
+      item.style.position = 'absolute';
+      item.style.width = `${colWidth}px`;
+      item.style.margin = '0';
+
+      // Elige la columna más baja; si empatan, toma la de más a la izquierda
+      let col = 0;
+      for (let i = 1; i < cols; i++) {
+        if (alturas[i] < alturas[col]) col = i;
+      }
+
+      const x = col * (colWidth + gap);
+      const y = alturas[col];
+
+      item.style.transform = `translate(${x}px, ${y}px)`;
+      alturas[col] = y + item.offsetHeight + gap;
+    });
+
+    galeria.style.height = `${Math.max(0, ...alturas)}px`;
+  }
+
+  window.addEventListener('load', acomodarGaleria);
+  window.addEventListener('resize', acomodarGaleria);
+  document.querySelectorAll('.galeria img').forEach((img) => {
+    img.addEventListener('load', acomodarGaleria);
+  });
+</script>
 </body>
 </html>
