@@ -146,19 +146,15 @@ footer {
   height: auto;
 }
 .galeria {
-  columns: 4 240px;
-  column-gap: 20px;
-  padding: 20px;
+  position: relative;
+  margin: 76px 20px 24px;
 }
 
 .galeria .marco {
-  break-inside: avoid;
-  margin: 0 0 24px;
-  padding: 6px; /* antes 18px, así no queda tanta luz/blanco */
   box-sizing: border-box;
   border: 24px solid transparent;
   border-image-source: url("lace.png");
-  border-image-slice: 84; /* sin "fill" */
+  border-image-slice: 84;
   border-image-repeat: round;
 }
 
