@@ -58,10 +58,22 @@
       
         
     </section>
+    <div class="contador">
+  <p class="contador-texto">Llevamos juntos</p>
+  <p class="contador-numero" id="dias">...</p>
+  <p class="contador-texto">días</p>
+</div>
   </main>
 
   <footer>
     <p>© 2026 Pepi couple</p>
   </footer>
+  <script>
+  const inicio = new Date(2026, 1, 20); // año, mes, día
+  const hoy = new Date();
+  const dias = Math.floor((hoy - inicio) / (1000 * 60 * 60 * 24));
+  document.getElementById("dias").textContent = dias;
+</script>
+<script src="sparkles.js"></script>
 </body>
 </html>
