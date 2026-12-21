@@ -4,7 +4,7 @@ body {
   line-height: 1.6;
   color: #222;
   background-color: #fff;
-  background-image: url("fondo.png");
+  background-image: url("background2.jpg");
 }
 .fondo-partido {
   margin: 0;
@@ -16,11 +16,11 @@ body {
 }       
 .portada {
   position: relative;
-  background-color: #FFD9E4;
+  background: none;
   color: #730021;
   text-align: center;
   padding: 50px 20px;
-  background-image: url("pbackground.jpg");
+  
 }
 
 .portada h1 {
