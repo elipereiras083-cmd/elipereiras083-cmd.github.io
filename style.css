@@ -11,7 +11,7 @@ body {
   min-height: 100vh;
   background-image: url('fondo-2.png'), url('fondo.png');
   background-position: left center, right center;
-  background-size: 35% 100%, 65% 100%;
+  background-size: 40% 100%, 60% 100%;
   background-repeat: no-repeat;
 }       
 .portada {
