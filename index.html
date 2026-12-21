@@ -59,9 +59,21 @@
         
     </section>
     <div class="contador">
-  <p class="contador-texto">Llevamos juntos</p>
-  <p class="contador-numero" id="dias">...</p>
-  <p class="contador-texto">días</p>
+  <p class="contador-titulo">Llevamos juntos</p>
+  <div class="contador-cajas">
+    <div class="contador-caja">
+      <span class="contador-numero" id="anios">0</span>
+      <span class="contador-texto" id="anios-texto">años</span>
+    </div>
+    <div class="contador-caja">
+      <span class="contador-numero" id="meses">0</span>
+      <span class="contador-texto" id="meses-texto">meses</span>
+    </div>
+    <div class="contador-caja">
+      <span class="contador-numero" id="dias">0</span>
+      <span class="contador-texto" id="dias-texto">días</span>
+    </div>
+  </div>
 </div>
   </main>
 
@@ -69,10 +81,34 @@
     <p>© 2026 Pepi couple</p>
   </footer>
   <script>
-  const inicio = new Date(2026, 1, 20); // año, mes, día
+  const inicio = new Date(2026, 1, 20); // año, mes (0 = enero), día
   const hoy = new Date();
-  const dias = Math.floor((hoy - inicio) / (1000 * 60 * 60 * 24));
+
+  let anios = hoy.getFullYear() - inicio.getFullYear();
+  let meses = hoy.getMonth() - inicio.getMonth();
+  let dias = hoy.getDate() - inicio.getDate();
+
+  if (dias < 0) {
+    meses--;
+    // suma los días del mes anterior
+    dias += new Date(hoy.getFullYear(), hoy.getMonth(), 0).getDate();
+  }
+  if (meses < 0) {
+    anios--;
+    meses += 12;
+  }
+
+  anios = Math.max(0, anios);
+  meses = Math.max(0, meses);
+  dias = Math.max(0, dias);
+
+  document.getElementById("anios").textContent = anios;
+  document.getElementById("meses").textContent = meses;
   document.getElementById("dias").textContent = dias;
+
+  document.getElementById("anios-texto").textContent = anios === 1 ? "año" : "años";
+  document.getElementById("meses-texto").textContent = meses === 1 ? "mes" : "meses";
+  document.getElementById("dias-texto").textContent = dias === 1 ? "día" : "días";
 </script>
 <script src="sparkles.js"></script>
 </body>
