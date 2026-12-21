@@ -543,11 +543,12 @@ body.el-page .volver-wrap {
   width: 260px;
   max-width: 90vw;
   min-height: calc(100vh - 60px);
-  margin: 30px 0 30px 140px;
+  margin: 0;
   padding: 24px 20px;
   background-color: #fff;
   background-image: url("fondo-2.png");
   border-radius: 12px;
+  flex-shrink: 0; 
 }
 .pepita-main {
   box-sizing: border-box;
@@ -616,4 +617,31 @@ body.el-page .volver-wrap {
   padding: 6px 12px;
   border-radius: 999px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.pepito-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin: 76px 2.5% 30px;
+}
+
+.pepito-extra {
+  box-sizing: border-box;
+  flex: 1;
+  max-width: 560px;
+  margin-top: 120px;
+  padding: 24px 20px;
+  background-color: #fff;
+  background-image: url("fondo-2.png");
+  border-radius: 12px;
+}
+
+.pepito-extra h2 {
+  margin: 0 0 8px;
+  color: #004FA3;
+}
+
+.pepito-extra p {
+  margin: 0;
+  color: #2E93FF;
 }
