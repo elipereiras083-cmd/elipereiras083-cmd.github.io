@@ -512,3 +512,20 @@ footer {
 }
 
   
+.perfil-card--el {
+  background-color: #D6EBFF;
+  border-color: #5FA8FF;
+  box-shadow: 0 4px 0 #5FA8FF;
+}
+
+.perfil-card--el:hover {
+  background-color: #BDE0FF;
+}
+
+.perfil-card--el .perfil-avatar {
+  border-color: #1F4E78;
+}
+
+.perfil-card--el .perfil-nombre {
+  color: #1F4E78;
+}
