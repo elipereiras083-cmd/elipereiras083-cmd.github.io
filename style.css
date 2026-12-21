@@ -581,3 +581,30 @@ body.el-page .volver-wrap {
     margin: 76px 30px 20px;
   }
 }
+.el-volver-wrap {
+  position: fixed;
+  top: 12px;
+  left: 16px;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.el-boton-back {
+  display: block;
+  width: 64px;
+  height: auto;
+  margin: 0;
+}
+
+.el-volver-texto {
+  font-family: 'Henny Penny', Helvetica, sans-serif;
+  font-weight: bold;
+  color: #2E93FF;
+  background-color: #C7E2FF;
+  padding: 6px 12px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
