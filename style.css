@@ -530,14 +530,14 @@ footer {
   color: #1F4E78;
 }
 body.el-page {
-  cursor: url("normal.ani") 0 0, auto;
+  cursor: url("el-normal.cur") 0 0, auto;
 }
 
 body.el-page a,
 body.el-page button,
 body.el-page .boton,
 body.el-page .volver-wrap {
-  cursor: url("link.ani") 8 0, pointer;
+  cursor: url("el-link.cur") 8 0, pointer;
 }
 .pepito-main {
   box-sizing: border-box;
