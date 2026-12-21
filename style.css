@@ -501,7 +501,15 @@ footer {
   background-image: url("pepito-background.jpg");
   cursor: url("normal.cur") 0 0, default;
 }
-
+.pepita-body {
+  font-family: Fredoka, Helvetica, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+  background-image: url("ella-background.jpg");
+  cursor: url("normal.cur") 0 0, default;
+}
 .pepito-main {
   width: 20%;
   margin: 30px 20px 30px 2.5%;
