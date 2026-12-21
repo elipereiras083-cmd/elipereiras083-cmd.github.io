@@ -549,7 +549,17 @@ body.el-page .volver-wrap {
   background-image: url("fondo-2.png");
   border-radius: 12px;
 }
-
+.pepita-main {
+  box-sizing: border-box;
+  width: 260px;
+  max-width: 90vw;
+  min-height: calc(100vh - 60px);
+  margin: 30px 0 30px 2.5%;
+  padding: 24px 20px;
+  background-color: #fff;
+  background-image: url("fondo-2.png");
+  border-radius: 12px;
+}
 .pepito-image {
   display: block;
   width: 100%;
