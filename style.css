@@ -261,8 +261,11 @@ footer {
 
 .cancion-meta .cancion-desc {
   margin: 0 !important;
+  color: #730021;
+  font-weight: 700;
+}
 
-  .chispa {
+.chispa {
   position: fixed;
   pointer-events: none;
   z-index: 9999;
@@ -276,9 +279,6 @@ footer {
     opacity: 0;
     transform: translate(-50%, 20px) scale(0.3);
   }
-}
-  color: #730021;
-  font-weight: 700;
 }
 
 @media (max-width: 680px) {
