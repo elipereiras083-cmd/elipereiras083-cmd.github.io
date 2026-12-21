@@ -622,7 +622,7 @@ body.el-page .volver-wrap {
   display: flex;
   align-items: flex-start;
   gap: 24px;
-  margin: 76px 2.5% 30px;
+  margin: 30px 2.5% 30px 140px;   /* arriba, derecha, abajo, izquierda */
 }
 
 .pepito-extra {
