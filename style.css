@@ -680,3 +680,27 @@ body.el-page .volver-wrap {
   margin: 0;
   font-size: 1.1rem;
 }
+.contador {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 10px 28px;
+  background-color: #FFD9E4;
+  border: 2px solid #FF2865;
+  border-radius: 18px;
+  box-shadow: 0 4px 0 #FF2865;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.contador-numero {
+  margin: 0;
+  font-family: 'Mea Culpa', cursive;
+  font-size: 3rem;
+  color: #730021;
+}
+
+.contador-texto {
+  margin: 0;
+  font-weight: 700;
+  color: #730021;
+}
