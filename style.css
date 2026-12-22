@@ -1214,6 +1214,7 @@ body.lt-body {
 }
 
 .pepita-body .pepita-extra {
+  position: relative;
   margin-top: 120px; 
 }
 
@@ -1228,4 +1229,14 @@ body.lt-body {
     min-height: 0;
     margin: 0;
   }
+}
+.apoyado-ella {
+  position: absolute;
+  bottom: calc(100% - 2px); /* apoyada en el borde superior */
+  left: 30px;                /* del lado izquierdo del bloque */
+  width: 110px;
+  height: auto;
+  pointer-events: none;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 3px 4px rgba(115, 0, 33, 0.25));
 }
