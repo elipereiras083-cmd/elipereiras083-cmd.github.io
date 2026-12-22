@@ -1285,7 +1285,7 @@ body.lt-body {
 
 .pepita-body .pepita-extra {
   position: relative;
-  margin-top: 0;
+  margin-top: 120px; /* baja el bloque extra respecto al main */
 }
 
 .apoyado-ella {
@@ -1303,6 +1303,10 @@ body.lt-body {
   .pepita-body .pepito-layout {
     flex-direction: column;
     margin: 64px 12px 20px;
+  }
+
+  .pepita-body .pepita-extra {
+    margin-top: 72px; /* en celular queda escalonado sin irse demasiado abajo */
   }
 
   .pepita-body .pepita-main {
