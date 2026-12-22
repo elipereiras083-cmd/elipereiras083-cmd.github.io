@@ -1077,3 +1077,127 @@ body.el-page .volver-wrap {
   margin: 36px 0 0;
   font-weight: 700;
 }
+/* Botón "Nuestra línea de tiempo" en nosotros.html */
+.lt-cta-section {
+  margin: 28px 0 6px;
+}
+
+.boton-linea {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 16px 22px;
+  background: linear-gradient(135deg, #FFD9E4 0%, #FFEAF0 100%);
+  border: 2px solid #FF2865;
+  border-radius: 20px;
+  box-shadow: 0 5px 0 #FF2865, 0 10px 18px rgba(115, 0, 33, 0.12);
+  text-decoration: none;
+  color: #730021;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.boton-linea:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 #FF2865, 0 14px 22px rgba(115, 0, 33, 0.16);
+}
+
+.boton-linea:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #FF2865;
+}
+
+.boton-linea-icono {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  font-size: 1.7rem;
+  background-color: #fff;
+  border: 2px solid #FF2865;
+  border-radius: 50%;
+}
+
+/* Línea de tiempo más prolija y estética */
+.lt-ventana {
+  overflow-x: auto;
+  overflow-y: hidden;
+  background-color: #fff;
+  background-image: url("fondo-2.png");
+  border: 2px solid #FF2865;
+  border-radius: 22px;
+  box-shadow: 0 6px 0 #FF2865, 0 12px 24px rgba(115, 0, 33, 0.12);
+  scrollbar-color: #FF2865 #FFEAF0;
+  scrollbar-width: thin;
+}
+
+.lt-ventana::-webkit-scrollbar {
+  height: 10px;
+}
+
+.lt-ventana::-webkit-scrollbar-track {
+  background: #FFEAF0;
+  border-radius: 999px;
+}
+
+.lt-ventana::-webkit-scrollbar-thumb {
+  background: #FF2865;
+  border-radius: 999px;
+}
+
+.lt-eje {
+  height: 6px;
+  background: linear-gradient(90deg, #FF8FAE, #FF2865, #FF8FAE);
+  border-radius: 999px;
+}
+
+.lt-marca {
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  background-color: #fff;
+  border: 3px solid #FF2865;
+  box-shadow: 0 4px 0 #FF2865;
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.lt-marca:hover {
+  background-color: #FFD9E4;
+  transform: translate(-50%, -50%) scale(1.12);
+}
+
+.lt-marca.activa {
+  background-color: #FF2865;
+  box-shadow: 0 0 0 6px rgba(255, 40, 101, 0.2), 0 4px 0 #730021;
+  transform: translate(-50%, -50%) scale(1.18);
+}
+
+.lt-etiqueta {
+  max-width: 150px;
+  padding: 4px 10px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid #FFB8CC;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(115, 0, 33, 0.08);
+}
+
+.lt-detalle {
+  margin-top: 20px;
+  padding: 22px 26px;
+  border-radius: 22px;
+  box-shadow: 0 6px 0 #FF2865, 0 12px 24px rgba(115, 0, 33, 0.12);
+}
+
+.lt-detalle .boton {
+  color: #fff;
+  border-radius: 999px;
+  box-shadow: 0 3px 0 #730021;
+  transition: transform 0.15s ease;
+}
+
+.lt-detalle .boton:hover {
+  transform: translateY(-2px);
+}
