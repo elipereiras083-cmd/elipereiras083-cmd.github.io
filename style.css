@@ -787,3 +787,50 @@ body.el-page .volver-wrap {
   image-rendering: pixelated;
   filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.2));
 }
+.boton-linea {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 460px;
+  margin: 20px auto;
+  padding: 16px 22px;
+  background-color: #FFD9E4;
+  border: 2px solid #FF2865;
+  border-radius: 18px;
+  box-shadow: 0 4px 0 #FF2865;
+  text-decoration: none;
+  color: #730021;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.boton-linea:hover {
+  transform: translateY(-4px);
+  background-color: #ffc4d6;
+}
+
+.boton-linea-icono {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.boton-linea-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  line-height: 1.25;
+}
+
+.boton-linea-texto strong {
+  font-family: 'Mea Culpa', cursive;
+  font-weight: normal;
+  font-size: 1.9rem;
+}
+
+.boton-linea-texto small {
+  font-size: 0.95rem;
+}
+
+.boton-linea-flecha {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
