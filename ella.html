@@ -46,7 +46,15 @@
     </div>
 
   </div>
-
+<script>
+    const cartita = document.querySelector(".cartita");
+    const resumen = document.querySelector(".cartita-boton");
+    if (cartita && resumen) {
+      cartita.addEventListener("toggle", () => {
+        resumen.textContent = cartita.open ? "📪 Cerrar cartita" : "💌 Abrir cartita";
+      });
+    }
+  </script>
   <script src="sparkles.js"></script>
 </body>
 </html>
