@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuestra historia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Fredoka:wght@400;700&family=Mea+Culpa&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="volver-wrap" href="nosotros.html">
+    <span class="volver-texto">Volver</span>
+  </a>
+
+  <div class="lt-pagina">
+    <h1 class="lt-titulo">Nuestra historia</h1>
+    <p class="lt-ayuda">Tocá un ícono para ver el momento. Con + y − acercás o alejás la línea, y deslizando te movés por el tiempo.</p>
+
+    <div class="lt-controles">
+      <button class="lt-btn" id="lt-menos" type="button" aria-label="Alejar">−</button>
+      <span class="lt-zoom-texto" id="lt-zoom-texto">100%</span>
+      <button class="lt-btn" id="lt-mas" type="button" aria-label="Acercar">+</button>
+      <button class="lt-btn" id="lt-reiniciar" type="button">Reiniciar</button>
+    </div>
+
+    <div class="lt-ventana" id="lt-ventana">
+      <div class="lt-pista" id="lt-pista"></div>
+    </div>
+
+    <div class="lt-detalle" id="lt-detalle" aria-live="polite">
+      <p class="lt-vacio">Tocá un ícono de la línea 💗</p>
+    </div>
+  </div>
+
+  <script>
+    // ====== ACÁ CARGÁS LOS MOMENTOS ======
+    // fecha: año-mes-día | icono: un emoji | enlace: la página del momento (opcional)
+    const eventos = [
+      { fecha: "2026-01-17", titulo: "Nos conocimos",      texto: "Recital de Maracuyá.",           icono: "🎸", enlace: "nos-conocimos.html" },
+      { fecha: "2026-02-01", titulo: "La primer charla",   texto: "Nuestra primera charla.",        icono: "💬", enlace: "primera-charla.html" },
+      { fecha: "2026-02-06", titulo: "Juntada",            texto: "El asado en la casa de Pacho.",  icono: "🍖", enlace: "juntada.html" },
+      { fecha: "2026-02-13", titulo: "Juntada... solos",   texto: "Birritas en Munro.",             icono: "🍺", enlace: "juntada-solos.html" },
+      { fecha: "2026-02-18", titulo: "Juntada... solos",   texto: "Río de Vicente López.",          icono: "🌊", enlace: "rio.html" },
+      { fecha: "2026-02-20", titulo: "Nuestro primer beso", texto: "El día que elegimos para nuestro aniversario.", icono: "💋", enlace: "primer-beso.html" }
+    ];
+    // =====================================
+
+    const ventana = document.getElementById("lt-ventana");
+    const pista = document.getElementById("lt-pista");
+    const detalle = document.getElementById("lt-detalle");
+    const textoZoom = document.getElementById("lt-zoom-texto");
+
+    const DIA = 24 * 60 * 60 * 1000;
+    const PAD = 60;
+    const niveles = [1, 1.5, 2, 3, 4, 6, 8];
+    let nivel = 0;
+    let ultimoWheel = 0;
+
+    function aFecha(s) {
+      const [a, m, d] = s.split("-").map(Number);
+      return new Date(a, m - 1, d);
+    }
+    function diasEntre(a, b) { return Math.round((b - a) / DIA); }
+    function capitalizar(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+    function fechaLarga(f) {
+      return capitalizar(f.toLocaleDateString("es-AR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }));
+    }
+    function fechaCorta(f) {
+      return f.toLocaleDateString("es-AR", { day: "numeric", month: "short" }).replace(".", "");
+    }
+    function crear(tag, clase, texto) {
+      const el = document.createElement(tag);
+      if (clase) el.className = clase;
+      if (texto) el.textContent = texto;
+      return el;
+    }
+
+    eventos.sort((a, b) => aFecha(a.fecha) - aFecha(b.fecha));
+    const inicio = aFecha(eventos[0].fecha);
+    const fin = aFecha(eventos[eventos.length - 1].fecha);
+    const total = Math.max(1, diasEntre(inicio, fin));
+
+    function pos(dias) {
+      return "calc(" + PAD + "px + (100% - " + (PAD * 2) + "px) * " + (dias / total) + ")";
+    }
+
+    function mostrar(i, boton) {
+      pista.querySelectorAll(".lt-marca.activa").forEach((b) => b.classList.remove("activa"));
+      boton.classList.add("activa");
+      const e = eventos[i];
+      detalle.innerHTML = "";
+      detalle.appendChild(crear("span", "lt-detalle-fecha", fechaLarga(aFecha(e.fecha))));
+      detalle.appendChild(crear("h2", "", e.titulo));
+      detalle.appendChild(crear("p", "", e.texto));
+      if (e.enlace) {
+        const a = crear("a", "boton", "Leer más →");
+        a.href = e.enlace;
+        detalle.appendChild(a);
+      }
+    }
+
+    function construir() {
+      pista.innerHTML = "";
+      pista.appendChild(crear("div", "lt-eje"));
+
+      for (let i = 0; i <= total; i++) {
+        const f = new Date(inicio.getFullYear(), inicio.getMonth(), inicio.getDate() + i);
+
+        const tick = crear("div", "lt-tick");
+        tick.style.left = pos(i);
+        pista.appendChild(tick);
+
+        const num = crear("div", "lt-dia", String(f.getDate()));
+        num.style.left = pos(i);
+        pista.appendChild(num);
+
+        if (i === 0 || f.getDate() === 1) {
+          const mes = crear("div", "lt-mes", capitalizar(f.toLocaleDateString("es-AR", { month: "long", year: "numeric" })));
+          mes.style.left = pos(i);
+          pista.appendChild(mes);
+        }
+      }
+
+      eventos.forEach((e, i) => {
+        const f = aFecha(e.fecha);
+        const dias = diasEntre(inicio, f);
+
+        const boton = crear("button", "lt-marca");
+        boton.type = "button";
+        boton.style.left = pos(dias);
+        boton.setAttribute("aria-label", e.titulo + ", " + fechaLarga(f));
+        if (e.imagen) {
+          const img = crear("img");
+          img.src = e.imagen;
+          img.alt = "";
+          boton.appendChild(img);
+        } else {
+          boton.textContent = e.icono || "💗";
+        }
+        boton.addEventListener("click", () => mostrar(i, boton));
+        pista.appendChild(boton);
+
+        const et = crear("div", "lt-etiqueta " + (i % 2 === 0 ? "arriba" : "abajo"));
+        et.style.left = pos(dias);
+        et.appendChild(crear("span", "lt-et-titulo", e.titulo));
+        et.appendChild(crear("span", "lt-et-fecha", fechaCorta(f)));
+        pista.appendChild(et);
+      });
+    }
+
+    function aplicarZoom(nuevo) {
+      nuevo = Math.min(niveles.length - 1, Math.max(0, nuevo));
+      const centro = ventana.scrollLeft + ventana.clientWidth / 2;
+      const fraccion = pista.offsetWidth ? centro / pista.offsetWidth : 0.5;
+
+      nivel = nuevo;
+      const base = Math.max(ventana.clientWidth, Math.min(total * 30 + PAD * 2, 3000));
+      const ancho = base * niveles[nivel];
+      pista.style.width = ancho + "px";
+      ventana.scrollLeft = fraccion * ancho - ventana.clientWidth / 2;
+
+      const pxPorDia = (ancho - PAD * 2) / total;
+      pista.classList.toggle("lt-ver-ticks", pxPorDia >= 6);
+      pista.classList.toggle("lt-ver-dias", pxPorDia >= 26);
+      textoZoom.textContent = Math.round(niveles[nivel] * 100) + "%";
+    }
+
+    document.getElementById("lt-mas").addEventListener("click", () => aplicarZoom(nivel + 1));
+    document.getElementById("lt-menos").addEventListener("click", () => aplicarZoom(nivel - 1));
+    document.getElementById("lt-reiniciar").addEventListener("click", () => {
+      aplicarZoom(0);
+      ventana.scrollLeft = 0;
+    });
+    ventana.addEventListener("wheel", (ev) => {
+      if (!ev.ctrlKey) return;
+      ev.preventDefault();
+      const ahora = Date.now();
+      if (ahora - ultimoWheel < 150) return;
+      ultimoWheel = ahora;
+      aplicarZoom(nivel + (ev.deltaY < 0 ? 1 : -1));
+    }, { passive: false });
+    window.addEventListener("resize", () => aplicarZoom(nivel));
+
+    construir();
+    aplicarZoom(0);
+  </script>
+  <script src="sparkles.js"></script>
+</body>
+</html>
