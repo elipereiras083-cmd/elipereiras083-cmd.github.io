@@ -1315,3 +1315,11 @@ body.lt-body {
     margin: 0;
   }
 }
+.pampita-body { 
+  font-family: Fredoka, Helvetica, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+  background-image: url("pampita-background.jpg");
+  cursor: url("pampita.cur") 0 0, default;
