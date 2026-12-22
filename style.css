@@ -1276,24 +1276,33 @@ body.lt-body {
   font-size: 1.9rem;
   color: #631229;
 }
-  background-image: url("pbackground.jpg");
-  background-repeat: repeat; /* usá no-repeat + background-size: cover si es una foto única */
-  background-position: center top;
-}
+
 .pepita-body .pepito-layout {
   flex-direction: row-reverse;
-  margin: 76px 120px 30px 2.5%; /* más margen a la derecha por el botón Volver */
+  margin: 56px 16px 24px 2.5%;
+  gap: 16px;
 }
 
 .pepita-body .pepita-extra {
   position: relative;
-  margin-top: 120px; 
+  margin-top: 0;
+}
+
+.apoyado-ella {
+  position: absolute;
+  bottom: calc(100% - 2px);
+  left: 30px;
+  width: 110px;
+  height: auto;
+  pointer-events: none;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 3px 4px rgba(115, 0, 33, 0.25));
 }
 
 @media (max-width: 768px) {
   .pepita-body .pepito-layout {
     flex-direction: column;
-    margin: 76px 20px 30px;
+    margin: 64px 12px 20px;
   }
 
   .pepita-body .pepita-main {
@@ -1301,34 +1310,4 @@ body.lt-body {
     min-height: 0;
     margin: 0;
   }
-}
-.apoyado-ella {
-  position: absolute;
-  bottom: calc(100% - 2px);
-  left: 30px;
-  width: 110px;
-  height: auto;
-  pointer-events: none;
-  image-rendering: pixelated;
-  filter: drop-shadow(0 3px 4px rgba(115, 0, 33, 0.25));
-}
-.pepita-body .pepito-layout {
-  margin: 56px 16px 24px 2.5%;
-  gap: 16px;
-}
-
-@media (max-width: 768px) {
-  .pepita-body .pepito-layout {
-    margin: 64px 12px 20px;
-  }
-}
-.apoyado-ella {
-  position: absolute;
-  bottom: calc(100% - 2px);
-  left: 30px;
-  width: 110px;
-  height: auto;
-  pointer-events: none;
-  image-rendering: pixelated;
-  filter: drop-shadow(0 3px 4px rgba(115, 0, 33, 0.25));
 }
