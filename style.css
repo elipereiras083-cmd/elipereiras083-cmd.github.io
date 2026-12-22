@@ -78,7 +78,7 @@ body {
 
 .boton {
   display: inline-block;
-  background-color: #FF2865;
+  background-color: #DF4E77;
   color: #631229;
   padding: 12px 24px;
   border-radius: 8px;
@@ -245,7 +245,7 @@ footer {
   font-family: 'Henny Penny', Helvetica, sans-serif;
   font-weight: bold;
   color: #631229;
-  background-color: #FFD9E4;
+  background-color: #FBE9EE;
   padding: 6px 12px;
   border-radius: 999px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
@@ -423,11 +423,11 @@ footer {
   align-items: center;
   gap: 12px;
   padding: 18px 14px;
-  background-color: #FFD9E4;
-  border: 2px solid #FF2865;
+  background-color: #FBE9EE;
+  border: 2px solid #DF4E77;
   border-radius: 18px;
   text-decoration: none;
-  box-shadow: 0 4px 0 #FF2865;
+  box-shadow: 0 4px 0 #DF4E77;
   transition: transform 0.15s ease, background-color 0.15s ease;
 }
 
@@ -704,10 +704,10 @@ body.el-page .volver-wrap {
   align-items: center;
   min-width: 90px;
   padding: 10px 18px;
-  background-color: #FFD9E4;
-  border: 2px solid #FF2865;
+  background-color: #FBE9EE;
+  border: 2px solid #DF4E77;
   border-radius: 18px;
-  box-shadow: 0 4px 0 #FF2865;
+  box-shadow: 0 4px 0 #DF4E77;
   line-height: 1.2;
 }
 
@@ -794,10 +794,10 @@ body.el-page .volver-wrap {
   max-width: 460px;
   margin: 20px auto;
   padding: 16px 22px;
-  background-color: #FFD9E4;
-  border: 2px solid #FF2865;
+  background-color: #FBE9EE;
+  border: 2px solid #DF4E77;
   border-radius: 18px;
-  box-shadow: 0 4px 0 #FF2865;
+  box-shadow: 0 4px 0 #DF4E77;
   text-decoration: none;
   color: #631229;
   transition: transform 0.15s ease, background-color 0.15s ease;
@@ -845,10 +845,10 @@ body.el-page .volver-wrap {
   display: table;
   margin: 0 auto 10px;
   padding: 4px 30px;
-  background-color: #FFD9E4;
-  border: 2px solid #FF2865;
+  background-color: #FBE9EE;
+  border: 2px solid #DF4E77;
   border-radius: 18px;
-  box-shadow: 0 4px 0 #FF2865;
+  box-shadow: 0 4px 0 #DF4E77;
   font-family: 'Mea Culpa', cursive;
   font-weight: normal;
   font-size: 2.8rem;
@@ -880,16 +880,16 @@ body.el-page .volver-wrap {
   font-weight: 700;
   font-size: 1.1rem;
   color: #631229;
-  background-color: #FFD9E4;
-  border: 2px solid #FF2865;
+  background-color: #FBE9EE;
+  border: 2px solid #DF4E77;
   border-radius: 999px;
-  box-shadow: 0 3px 0 #FF2865;
+  box-shadow: 0 3px 0 #DF4E77;
   cursor: pointer;
 }
 
 .lt-btn:active {
   transform: translateY(2px);
-  box-shadow: 0 1px 0 #FF2865;
+  box-shadow: 0 1px 0 #DF4E77;
 }
 
 .lt-zoom-texto {
@@ -907,9 +907,9 @@ body.el-page .volver-wrap {
   overflow-y: hidden;
   background-color: #fff;
   background-image: url("fondo-2.png");
-  border: 2px solid #FF2865;
+  border: 2px solid #DF4E77;
   border-radius: 18px;
-  box-shadow: 0 4px 0 #FF2865;
+  box-shadow: 0 4px 0 #DF4E77;
 }
 
 .lt-pista {
@@ -923,7 +923,7 @@ body.el-page .volver-wrap {
   right: 0;
   top: 50%;
   height: 4px;
-  background-color: #FF2865;
+  background-color: #DF4E77;
   border-radius: 2px;
   transform: translateY(-50%);
 }
@@ -963,7 +963,7 @@ body.el-page .volver-wrap {
   padding-left: 8px;
   border-left: 2px dashed #F4C3D1;
   font-weight: 700;
-  color: #FF2865;
+  color: #DF4E77;
   white-space: nowrap;
 }
 
@@ -978,10 +978,10 @@ body.el-page .volver-wrap {
   height: 44px;
   padding: 0;
   font-size: 1.4rem;
-  background-color: #FFD9E4;
-  border: 3px solid #FF2865;
+  background-color: #FBE9EE;
+  border: 3px solid #DF4E77;
   border-radius: 50%;
-  box-shadow: 0 3px 0 #FF2865;
+  box-shadow: 0 3px 0 #DF4E77;
   transform: translate(-50%, -50%);
   cursor: pointer;
 }
@@ -998,7 +998,7 @@ body.el-page .volver-wrap {
 }
 
 .lt-marca.activa {
-  background-color: #FF2865;
+  background-color: #DF4E77;
   transform: translate(-50%, -50%) scale(1.2);
 }
 
@@ -1043,9 +1043,9 @@ body.el-page .volver-wrap {
   text-align: center;
   background-color: #fff;
   background-image: url("fondo-2.png");
-  border: 2px solid #FF2865;
+  border: 2px solid #DF4E77;
   border-radius: 18px;
-  box-shadow: 0 4px 0 #FF2865;
+  box-shadow: 0 4px 0 #DF4E77;
 }
 
 .lt-detalle h2 {
@@ -1065,8 +1065,8 @@ body.el-page .volver-wrap {
 .lt-detalle-fecha {
   display: inline-block;
   padding: 2px 12px;
-  background-color: #FFD9E4;
-  border: 2px solid #FF2865;
+  background-color: #FBE9EE;
+  border: 2px solid #DF4E77;
   border-radius: 999px;
   font-size: 0.9rem;
   font-weight: 700;
@@ -1089,10 +1089,10 @@ body.el-page .volver-wrap {
   max-width: 460px;
   margin: 0 auto;
   padding: 16px 22px;
-  background: linear-gradient(135deg, #FFD9E4 0%, #FFEAF0 100%);
-  border: 2px solid #FF2865;
+  background: linear-gradient(135deg, #FBE9EE 0%, #FFEAF0 100%);
+  border: 2px solid #DF4E77;
   border-radius: 20px;
-  box-shadow: 0 5px 0 #FF2865, 0 10px 18px rgba(115, 0, 33, 0.12);
+  box-shadow: 0 5px 0 #DF4E77, 0 10px 18px rgba(115, 0, 33, 0.12);
   text-decoration: none;
   color: #631229;
   transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
@@ -1100,12 +1100,12 @@ body.el-page .volver-wrap {
 
 .boton-linea:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 0 #FF2865, 0 14px 22px rgba(115, 0, 33, 0.16);
+  box-shadow: 0 8px 0 #DF4E77, 0 14px 22px rgba(115, 0, 33, 0.16);
 }
 
 .boton-linea:active {
   transform: translateY(3px);
-  box-shadow: 0 2px 0 #FF2865;
+  box-shadow: 0 2px 0 #DF4E77;
 }
 
 .boton-linea-icono {
@@ -1117,7 +1117,7 @@ body.el-page .volver-wrap {
   flex-shrink: 0;
   font-size: 1.7rem;
   background-color: #fff;
-  border: 2px solid #FF2865;
+  border: 2px solid #DF4E77;
   border-radius: 50%;
 }
 
@@ -1127,10 +1127,10 @@ body.el-page .volver-wrap {
   overflow-y: hidden;
   background-color: #fff;
   background-image: url("fondo-2.png");
-  border: 2px solid #FF2865;
+  border: 2px solid #DF4E77;
   border-radius: 22px;
-  box-shadow: 0 6px 0 #FF2865, 0 12px 24px rgba(115, 0, 33, 0.12);
-  scrollbar-color: #FF2865 #FFEAF0;
+  box-shadow: 0 6px 0 #DF4E77, 0 12px 24px rgba(115, 0, 33, 0.12);
+  scrollbar-color: #DF4E77 #FFEAF0;
   scrollbar-width: thin;
 }
 
@@ -1144,13 +1144,13 @@ body.el-page .volver-wrap {
 }
 
 .lt-ventana::-webkit-scrollbar-thumb {
-  background: #FF2865;
+  background: #DF4E77;
   border-radius: 999px;
 }
 
 .lt-eje {
   height: 6px;
-  background: linear-gradient(90deg, #FF8FAE, #FF2865, #FF8FAE);
+  background: linear-gradient(90deg, #FF8FAE, #DF4E77, #FF8FAE);
   border-radius: 999px;
 }
 
@@ -1159,18 +1159,18 @@ body.el-page .volver-wrap {
   height: 50px;
   font-size: 1.5rem;
   background-color: #fff;
-  border: 3px solid #FF2865;
-  box-shadow: 0 4px 0 #FF2865;
+  border: 3px solid #DF4E77;
+  box-shadow: 0 4px 0 #DF4E77;
   transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .lt-marca:hover {
-  background-color: #FFD9E4;
+  background-color: #FBE9EE;
   transform: translate(-50%, -50%) scale(1.12);
 }
 
 .lt-marca.activa {
-  background-color: #FF2865;
+  background-color: #DF4E77;
   box-shadow: 0 0 0 6px rgba(255, 40, 101, 0.2), 0 4px 0 #631229;
   transform: translate(-50%, -50%) scale(1.18);
 }
@@ -1188,7 +1188,7 @@ body.el-page .volver-wrap {
   margin-top: 20px;
   padding: 22px 26px;
   border-radius: 22px;
-  box-shadow: 0 6px 0 #FF2865, 0 12px 24px rgba(115, 0, 33, 0.12);
+  box-shadow: 0 6px 0 #DF4E77, 0 12px 24px rgba(115, 0, 33, 0.12);
 }
 
 .lt-detalle .boton {
@@ -1203,7 +1203,7 @@ body.el-page .volver-wrap {
 }
 
 body.lt-body {
-  background-color: #FFD9E4;
+  background-color: #FBE9EE;
   background-image: url("pbackground.jpg");
   background-repeat: repeat;
   background-position: center top;
@@ -1228,7 +1228,7 @@ body.lt-body {
   font-weight: 700;
   font-size: 1rem;
   color: #fff;
-  background-color: #FF2865;
+  background-color: #DF4E77;
   border: none;
   border-radius: 999px;
   padding: 10px 24px;
