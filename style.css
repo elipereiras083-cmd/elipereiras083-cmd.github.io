@@ -20,7 +20,7 @@ body {
 .portada {
   position: relative;
   background: none;
-  color: #730021;
+  color: #631229;
   text-align: center;
   padding: 50px 20px;
 }
@@ -57,7 +57,7 @@ body {
   font-family: 'Mea Culpa', cursive;
   font-size: clamp(2rem, 5vw, 3.2rem);
   font-weight: normal;
-  color: #730021;
+  color: #631229;
   text-align: center;
   pointer-events: none;
 }
@@ -79,7 +79,7 @@ body {
 .boton {
   display: inline-block;
   background-color: #FF2865;
-  color: #730021;
+  color: #631229;
   padding: 12px 24px;
   border-radius: 8px;
   text-decoration: none;
@@ -109,11 +109,11 @@ section {
 }
 
 h2 {
-  color: #730021;
+  color: #631229;
 }
 
 a {
-  color: #730021;
+  color: #631229;
 }
 
 a,
@@ -244,7 +244,7 @@ footer {
 .volver-texto {
   font-family: 'Henny Penny', Helvetica, sans-serif;
   font-weight: bold;
-  color: #730021;
+  color: #631229;
   background-color: #FFD9E4;
   padding: 6px 12px;
   border-radius: 999px;
@@ -304,7 +304,7 @@ footer {
   margin: 0;
   font-family: Fredoka, Helvetica, sans-serif;
   font-size: 0.95rem;
-  color: #730021;
+  color: #631229;
   font-weight: 700;
 }
 
@@ -356,7 +356,7 @@ footer {
   font-family: 'Mea Culpa', cursive;
   font-weight: normal;
   font-size: 2.8rem;
-  color: #730021;
+  color: #631229;
   text-decoration: none;
 }
 .yt-mini-wrap {
@@ -392,7 +392,7 @@ footer {
 .media-item p {
   margin: 0 0 8px;
   font-weight: 700;
-  color: #730021;
+  color: #631229;
 }
 
 .media-item iframe {
@@ -441,7 +441,7 @@ footer {
   height: 104px;
   object-fit: cover;
   border-radius: 50%;
-  border: 3px solid #730021;
+  border: 3px solid #631229;
   background-color: #fff;
   display: block;
 }
@@ -450,7 +450,7 @@ footer {
   font-family: 'Mea Culpa', cursive;
   font-size: 2rem;
   line-height: 1;
-  color: #730021;
+  color: #631229;
 }
 
 @media (max-width: 480px) {
@@ -555,7 +555,7 @@ body.el-page .volver-wrap {
   font-weight: normal;
   font-size: 2.5rem;
   line-height: 1.1;
-  color: #730021;
+  color: #631229;
 }
 
 .pepita-main p {
@@ -648,7 +648,7 @@ body.el-page .volver-wrap {
 }
 .pepita-extra h2 {
   margin: 0 0 8px;
-  color: #730021
+  color: #631229
 }
 .pepita-extra p {
   margin: 0;
@@ -688,7 +688,7 @@ body.el-page .volver-wrap {
 .contador-titulo {
   margin: 0 0 10px;
   font-weight: 700;
-  color: #730021;
+  color: #631229;
 }
 
 .contador-cajas {
@@ -714,12 +714,12 @@ body.el-page .volver-wrap {
 .contador-numero {
   font-family: 'Mea Culpa', cursive;
   font-size: 3rem;
-  color: #730021;
+  color: #631229;
 }
 
 .contador-texto {
   font-weight: 700;
-  color: #730021;
+  color: #631229;
 }
 .amo-caja {
   margin-top: 24px;
@@ -799,7 +799,7 @@ body.el-page .volver-wrap {
   border-radius: 18px;
   box-shadow: 0 4px 0 #FF2865;
   text-decoration: none;
-  color: #730021;
+  color: #631229;
   transition: transform 0.15s ease, background-color 0.15s ease;
 }
 
@@ -853,7 +853,7 @@ body.el-page .volver-wrap {
   font-weight: normal;
   font-size: 2.8rem;
   line-height: 1.2;
-  color: #730021;
+  color: #631229;
 }
 
 .lt-ayuda {
@@ -861,7 +861,7 @@ body.el-page .volver-wrap {
   margin: 0 auto 14px;
   text-align: center;
   font-weight: 700;
-  color: #730021;
+  color: #631229;
 }
 
 .lt-controles {
@@ -879,7 +879,7 @@ body.el-page .volver-wrap {
   font-family: Fredoka, Helvetica, sans-serif;
   font-weight: 700;
   font-size: 1.1rem;
-  color: #730021;
+  color: #631229;
   background-color: #FFD9E4;
   border: 2px solid #FF2865;
   border-radius: 999px;
@@ -897,7 +897,7 @@ body.el-page .volver-wrap {
   padding: 4px 10px;
   text-align: center;
   font-weight: 700;
-  color: #730021;
+  color: #631229;
   background-color: #fff;
   border-radius: 999px;
 }
@@ -949,7 +949,7 @@ body.el-page .volver-wrap {
   top: calc(50% + 12px);
   transform: translateX(-50%);
   font-size: 0.7rem;
-  color: #730021;
+  color: #631229;
 }
 
 .lt-ver-dias .lt-dia {
@@ -961,7 +961,7 @@ body.el-page .volver-wrap {
   top: 10px;
   bottom: 10px;
   padding-left: 8px;
-  border-left: 2px dashed #FFB8CC;
+  border-left: 2px dashed #F4C3D1;
   font-weight: 700;
   color: #FF2865;
   white-space: nowrap;
@@ -1012,7 +1012,7 @@ body.el-page .volver-wrap {
   max-width: 140px;
   text-align: center;
   line-height: 1.2;
-  color: #730021;
+  color: #631229;
   transform: translateX(-50%);
   pointer-events: none;
 }
@@ -1054,12 +1054,12 @@ body.el-page .volver-wrap {
   font-weight: normal;
   font-size: 2.2rem;
   line-height: 1.1;
-  color: #730021;
+  color: #631229;
 }
 
 .lt-detalle p {
   margin: 0 0 12px;
-  color: #730021;
+  color: #631229;
 }
 
 .lt-detalle-fecha {
@@ -1070,7 +1070,7 @@ body.el-page .volver-wrap {
   border-radius: 999px;
   font-size: 0.9rem;
   font-weight: 700;
-  color: #730021;
+  color: #631229;
 }
 
 .lt-vacio {
@@ -1094,7 +1094,7 @@ body.el-page .volver-wrap {
   border-radius: 20px;
   box-shadow: 0 5px 0 #FF2865, 0 10px 18px rgba(115, 0, 33, 0.12);
   text-decoration: none;
-  color: #730021;
+  color: #631229;
   transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
 
@@ -1171,7 +1171,7 @@ body.el-page .volver-wrap {
 
 .lt-marca.activa {
   background-color: #FF2865;
-  box-shadow: 0 0 0 6px rgba(255, 40, 101, 0.2), 0 4px 0 #730021;
+  box-shadow: 0 0 0 6px rgba(255, 40, 101, 0.2), 0 4px 0 #631229;
   transform: translate(-50%, -50%) scale(1.18);
 }
 
@@ -1179,7 +1179,7 @@ body.el-page .volver-wrap {
   max-width: 150px;
   padding: 4px 10px;
   background-color: rgba(255, 255, 255, 0.9);
-  border: 1px solid #FFB8CC;
+  border: 1px solid #F4C3D1;
   border-radius: 12px;
   box-shadow: 0 2px 6px rgba(115, 0, 33, 0.08);
 }
@@ -1194,7 +1194,7 @@ body.el-page .volver-wrap {
 .lt-detalle .boton {
   color: #fff;
   border-radius: 999px;
-  box-shadow: 0 3px 0 #730021;
+  box-shadow: 0 3px 0 #631229;
   transition: transform 0.15s ease;
 }
 
