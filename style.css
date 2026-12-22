@@ -1204,6 +1204,71 @@ body.el-page .volver-wrap {
 
 body.lt-body {
   background-color: #FFD9E4;
+  .cartita-caja {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 2px dashed #FFB8CC;
+  text-align: center;
+}
+
+.cartita-caja h2 {
+  margin: 0 0 12px;
+  color: #730021;
+}
+
+.cartita-boton {
+  display: inline-block;
+  list-style: none;
+  font-family: Fredoka, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #FF2865;
+  border-radius: 999px;
+  padding: 10px 24px;
+  box-shadow: 0 4px 0 #730021;
+  cursor: pointer;
+  user-select: none;
+}
+
+.cartita-boton::-webkit-details-marker {
+  display: none;
+}
+
+.cartita-boton:hover {
+  background-color: #E67595;
+}
+
+.cartita[open] .cartita-boton {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #631229;
+}
+
+.cartita-papel {
+  max-width: 520px;
+  margin: 16px auto 0;
+  padding: 18px 22px;
+  text-align: left;
+  background-color: #FBE9EE;
+  border: 2px solid #F4C3D1;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(115, 0, 33, 0.1);
+  color: #631229;
+  animation: aparecer 0.35s ease;
+}
+
+.cartita-papel p {
+  margin: 0 0 10px;
+  color: #631229;
+}
+
+.cartita-firma {
+  margin: 12px 0 0;
+  text-align: right;
+  font-family: 'Mea Culpa', cursive;
+  font-size: 1.9rem;
+  color: #631229;
+}
   background-image: url("pbackground.jpg");
   background-repeat: repeat; /* usá no-repeat + background-size: cover si es una foto única */
   background-position: center top;
