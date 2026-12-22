@@ -1,21 +1,82 @@
 <!DOCTYPE html>
 <html lang="es">
   <head>
-      <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pampita</title>
     <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Fredoka:wght@400;700&family=Mea+Culpa&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-</head>
+  </head>
 <body class="pampita-body">
-  
   <a class="volver-wrap" href="extras.html">
+    <span class="volver-texto">Volver</span>
+  </a>
+
+  <main class="pampita-main">
+    
+    <div class="pampita-galeria">
+      <article class="marco">
+        <div class="marco-contenido">
+          <img src="pampita1.jpg" alt="Pampita 1">
+        </div>
+      </article>
+
+      <article class="marco">
+        <div class="marco-contenido">
+          <img src="pampita-gif1.jpg" alt="Pampita 2">
+        </div>
+      </article>
+
+      <article class="marco">
+        <div class="marco-contenido">
+          <img src="pampita-gif2" alt="Pampita 2">
+        </div>
+      </article>
       
-      <span class="volver-texto">Volver</span>
-    </a>
-  
-  <main>
-    <p>holasoypampita</p>
+    </div>
   </main>
+
+  <script>
+    function acomodarPampita() {
+      const galeria = document.querySelector('.pampita-galeria');
+      if (!galeria) return;
+
+      const items = Array.from(galeria.querySelectorAll('.marco'));
+      const gap = 20;
+      const minCol = 180; // más chico porque está adentro de <main>
+      const anchoDisp = galeria.clientWidth;
+      const cols = Math.max(1, Math.floor((anchoDisp + gap) / (minCol + gap)));
+      const colWidth = (anchoDisp - gap * (cols - 1)) / cols;
+      const alturas = new Array(cols).fill(0);
+
+      galeria.style.position = 'relative';
+
+      items.forEach((item) => {
+        item.style.position = 'absolute';
+        item.style.width = `${colWidth}px`;
+        item.style.margin = '0';
+
+        let col = 0;
+        for (let i = 1; i < cols; i++) {
+          if (alturas[i] < alturas[col]) col = i;
+        }
+
+        const x = col * (colWidth + gap);
+        const y = alturas[col];
+
+        item.style.transform = `translate(${x}px, ${y}px)`;
+        alturas[col] = y + item.offsetHeight + gap;
+      });
+
+      galeria.style.height = `${Math.max(0, ...alturas)}px`;
+    }
+
+    window.addEventListener('load', acomodarPampita);
+    window.addEventListener('resize', acomodarPampita);
+    document.querySelectorAll('.pampita-galeria img').forEach((img) => {
+      img.addEventListener('load', acomodarPampita);
+    });
+  </script>
+  <script src="sparkles.js"></script>
 </body>
 </html>
