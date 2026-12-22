@@ -1208,3 +1208,24 @@ body.lt-body {
   background-repeat: repeat; /* usá no-repeat + background-size: cover si es una foto única */
   background-position: center top;
 }
+.pepita-body .pepito-layout {
+  flex-direction: row-reverse;
+  margin: 76px 120px 30px 2.5%; /* más margen a la derecha por el botón Volver */
+}
+
+.pepita-body .pepita-extra {
+  margin-top: 120px; 
+}
+
+@media (max-width: 768px) {
+  .pepita-body .pepito-layout {
+    flex-direction: column;
+    margin: 76px 20px 30px;
+  }
+
+  .pepita-body .pepita-main {
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+  }
+}
