@@ -1204,16 +1204,21 @@ body.el-page .volver-wrap {
 
 body.lt-body {
   background-color: #FFD9E4;
-  .cartita-caja {
+  background-image: url("pbackground.jpg");
+  background-repeat: repeat;
+  background-position: center top;
+}
+
+.cartita-caja {
   margin-top: 24px;
   padding-top: 18px;
-  border-top: 2px dashed #FFB8CC;
+  border-top: 2px dashed #F4C3D1;
   text-align: center;
 }
 
 .cartita-caja h2 {
   margin: 0 0 12px;
-  color: #730021;
+  color: #631229;
 }
 
 .cartita-boton {
@@ -1224,9 +1229,10 @@ body.lt-body {
   font-size: 1rem;
   color: #fff;
   background-color: #FF2865;
+  border: none;
   border-radius: 999px;
   padding: 10px 24px;
-  box-shadow: 0 4px 0 #730021;
+  box-shadow: 0 4px 0 #631229;
   cursor: pointer;
   user-select: none;
 }
@@ -1239,9 +1245,10 @@ body.lt-body {
   background-color: #E67595;
 }
 
+.cartita-boton:active,
 .cartita[open] .cartita-boton {
-  transform: translateY(2px);
-  box-shadow: 0 2px 0 #631229;
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #631229;
 }
 
 .cartita-papel {
@@ -1252,7 +1259,7 @@ body.lt-body {
   background-color: #FBE9EE;
   border: 2px solid #F4C3D1;
   border-radius: 16px;
-  box-shadow: 0 4px 10px rgba(115, 0, 33, 0.1);
+  box-shadow: 0 4px 10px rgba(99, 18, 41, 0.12);
   color: #631229;
   animation: aparecer 0.35s ease;
 }
