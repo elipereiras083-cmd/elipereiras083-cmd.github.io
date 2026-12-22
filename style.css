@@ -1240,3 +1240,13 @@ body.lt-body {
   image-rendering: pixelated;
   filter: drop-shadow(0 3px 4px rgba(115, 0, 33, 0.25));
 }
+.pepita-body .pepito-layout {
+  margin: 56px 16px 24px 2.5%;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .pepita-body .pepito-layout {
+    margin: 64px 12px 20px;
+  }
+}
