@@ -464,6 +464,16 @@ footer {
     height: 82px;
   }
 }
+  
+.profile-body {
+  font-family: Fredoka, Helvetica, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+  background-image: url("fondogaleria.png");
+  cursor: url("normal.cur") 0 0, default;
+}
 .profile-page {
   min-height: 100vh;
   display: flex;
@@ -484,7 +494,7 @@ footer {
   line-height: 1.6;
   color: #222;
   background-color: #fff;
-  background-image: url("fondogaleria.png");
+  background-image: url("pepito-background.jpg");
   cursor: url("normal.cur") 0 0, default;
 }
 .pepita-body {
