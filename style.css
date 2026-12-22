@@ -1201,3 +1201,10 @@ body.el-page .volver-wrap {
 .lt-detalle .boton:hover {
   transform: translateY(-2px);
 }
+
+body.lt-body {
+  background-color: #FFD9E4;
+  background-image: url("pbackground.jpg");
+  background-repeat: repeat; /* usá no-repeat + background-size: cover si es una foto única */
+  background-position: center top;
+}
